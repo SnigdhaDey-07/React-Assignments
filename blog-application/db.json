@@ -1,0 +1,22 @@
+{
+  "blogs": [
+    {
+      "id": "1",
+      "title": "Welcome to My Blog",
+      "content": "This is my first blog post. I am excited to share my thoughts and experiences here.",
+      "image": "",
+      "video": "",
+      "author": "Admin",
+      "createdAt": "2026-12-14"
+    },
+    {
+      "id": "2",
+      "title": "Why I Love Technology",
+      "content": "Technology makes our lives easier and opens new opportunities for learning, creativity, and innovation.",
+      "image": "",
+      "video": "",
+      "author": "Admin",
+      "createdAt": "2026-12-14"
+    }
+  ]
+}
