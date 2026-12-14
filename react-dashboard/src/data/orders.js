@@ -1,0 +1,23 @@
+export const orders = [
+  { id: "ORD-1001", customer: "Olivia Rhye", email: "olivia@example.com", product: "Wireless Headphones", category: "Electronics", quantity: 2, amount: 5980, sales: 2, date: "2026-12-12", status: "Completed" },
+  { id: "ORD-1002", customer: "Phoenix Baker", email: "phoenix@example.com", product: "Classic Sneakers", category: "Fashion", quantity: 1, amount: 3499, sales: 1, date: "2026-12-11", status: "Processing" },
+  { id: "ORD-1003", customer: "Lana Steiner", email: "lana@example.com", product: "Table Lamp", category: "Home", quantity: 2, amount: 2400, sales: 2, date: "2026-12-10", status: "Pending" },
+  { id: "ORD-1004", customer: "Demi Wilkinson", email: "demi@example.com", product: "Smart Watch", category: "Electronics", quantity: 1, amount: 7999, sales: 1, date: "2026-12-09", status: "Completed" },
+  { id: "ORD-1005", customer: "Candice Wu", email: "candice@example.com", product: "Cotton T-Shirt", category: "Fashion", quantity: 3, amount: 1797, sales: 3, date: "2026-12-08", status: "Cancelled" },
+  { id: "ORD-1006", customer: "Natali Craig", email: "natali@example.com", product: "Bluetooth Speaker", category: "Electronics", quantity: 1, amount: 4299, sales: 1, date: "2026-11-27", status: "Completed" },
+  { id: "ORD-1007", customer: "Drew Cano", email: "drew@example.com", product: "Office Chair", category: "Home", quantity: 1, amount: 6500, sales: 1, date: "2026-11-22", status: "Processing" },
+  { id: "ORD-1008", customer: "Orlando Diggs", email: "orlando@example.com", product: "Running Shoes", category: "Fashion", quantity: 2, amount: 5998, sales: 2, date: "2026-11-18", status: "Completed" },
+  { id: "ORD-1009", customer: "Andi Lane", email: "andi@example.com", product: "Desk Organizer", category: "Home", quantity: 2, amount: 1598, sales: 2, date: "2026-10-30", status: "Pending" },
+  { id: "ORD-1010", customer: "Kate Morrison", email: "kate@example.com", product: "Wireless Mouse", category: "Electronics", quantity: 2, amount: 1798, sales: 2, date: "2026-10-24", status: "Completed" },
+  { id: "ORD-1011", customer: "Ellen Show", email: "ellen@example.com", product: "Hoodie", category: "Fashion", quantity: 1, amount: 2199, sales: 1, date: "2026-09-19", status: "Processing" },
+  { id: "ORD-1012", customer: "John Smith", email: "john@example.com", product: "Wall Clock", category: "Home", quantity: 1, amount: 1299, sales: 1, date: "2026-09-12", status: "Completed" },
+  { id: "ORD-1013", customer: "Sarah Wilson", email: "sarah@example.com", product: "Smart Watch", category: "Electronics", quantity: 1, amount: 7999, sales: 1, date: "2026-08-21", status: "Cancelled" },
+  { id: "ORD-1014", customer: "Mike Johnson", email: "mike@example.com", product: "Casual Shirt", category: "Fashion", quantity: 2, amount: 2598, sales: 2, date: "2026-08-15", status: "Completed" },
+  { id: "ORD-1015", customer: "Emma Davis", email: "emma@example.com", product: "Coffee Table", category: "Home", quantity: 1, amount: 8999, sales: 1, date: "2026-07-18", status: "Processing" },
+  { id: "ORD-1016", customer: "Noah Martin", email: "noah@example.com", product: "Gaming Keyboard", category: "Electronics", quantity: 1, amount: 4999, sales: 1, date: "2026-06-25", status: "Completed" },
+  { id: "ORD-1017", customer: "Ava Taylor", email: "ava@example.com", product: "Denim Jacket", category: "Fashion", quantity: 1, amount: 3999, sales: 1, date: "2026-05-14", status: "Pending" },
+  { id: "ORD-1018", customer: "Liam Brown", email: "liam@example.com", product: "Bookshelf", category: "Home", quantity: 1, amount: 7499, sales: 1, date: "2026-04-20", status: "Completed" },
+  { id: "ORD-1019", customer: "Mia Anderson", email: "mia@example.com", product: "Power Bank", category: "Electronics", quantity: 2, amount: 2398, sales: 2, date: "2026-03-11", status: "Processing" },
+  { id: "ORD-1020", customer: "Ethan Thomas", email: "ethan@example.com", product: "Sneakers", category: "Fashion", quantity: 1, amount: 4499, sales: 1, date: "2026-02-07", status: "Completed" },
+  { id: "ORD-1021", customer: "Sophia Garcia", email: "sophia@example.com", product: "Storage Basket", category: "Home", quantity: 3, amount: 1797, sales: 3, date: "2026-01-16", status: "Pending" }
+];
